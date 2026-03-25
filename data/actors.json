@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "علی محمدی",
+    "persona": "P05",
+    "topics": ["T01", "T03", "T07"],
+    "audience": "A02",
+    "platforms": ["ایتا", "روبیکا"]
+  },
+  {
+    "id": 2,
+    "name": "فاطمه احمدی",
+    "persona": "P07",
+    "topics": ["T05", "T04"],
+    "audience": "A01",
+    "platforms": ["اینستاگرام"]
+  },
+  {
+    "id": 3,
+    "name": "محمد رضایی",
+    "persona": "P02",
+    "topics": ["T07", "T02", "T01"],
+    "audience": "A04",
+    "platforms": ["تلگرام", "ایتا"]
+  }
+]
